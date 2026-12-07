@@ -72,7 +72,7 @@ CREATE TABLE sellers (
     seller_state VARCHAR(10)
 );
 
--- 8. Order Reviews Table (Notice no PRIMARY KEY yet—because raw data has duplicate review_ids!)
+-- 8. Order Reviews Table 
 CREATE TABLE order_reviews (
     review_id VARCHAR(50),
     order_id VARCHAR(50),
